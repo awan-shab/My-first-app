@@ -1,0 +1,8 @@
+{
+  "name": "FlashMaster AI - Spaced Repetition Flashcards",
+  "description": "Advanced spaced-repetition flashcard study app with AI deck generation, SM-2 algorithm, keyboard shortcuts, and mastery analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
